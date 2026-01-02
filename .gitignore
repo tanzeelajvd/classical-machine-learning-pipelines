@@ -1,5 +1,13 @@
+
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
 .env
 .DS_Store
+*Zone.Identifier
+.venv
+data/raw/
+data/temp/
+Thumbs.db
+.vscode/
+.idea/
